@@ -104,3 +104,7 @@ unifinderv2/
 | DELETE | `/api/admin/users/{id}` | Admin | Delete user |
 | PUT | `/api/admin/users/{id}/role` | Admin | Change user role |
 | GET | `/api/admin/analytics` | Admin | Analytics data |
+
+cd backend && ./mvnw test          # Backend тесты
+cd frontend && npm test            # Frontend тесты
+docker compose up --build          # Запуск в Docker
