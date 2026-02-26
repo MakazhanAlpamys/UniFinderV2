@@ -108,3 +108,6 @@ unifinderv2/
 cd backend && ./mvnw test          # Backend тесты
 cd frontend && npm test            # Frontend тесты
 docker compose up --build          # Запуск в Docker
+
+
+
